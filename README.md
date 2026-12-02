@@ -47,7 +47,7 @@ Skills and tools practiced through academic coursework and simulated labs.
 | Project | Focus |
 | --- | --- |
 | **[Man-in-the-Middle Attack Research](https://github.com/DesiraeBolich/cybersecurity-research/tree/main/man-in-the-middle-attacks)** | Attack techniques, network vulnerabilities, threat indicators, and defensive mitigation strategies |
-| **Systems Analysis & Design** | Feasibility assessments, business process modeling, data flow diagrams, and information system design |
+| **[Systems Analysis & Design](https://github.com/DesiraeBolich/systems-analysis-and-design/tree/main/hudson-kayak-adventures)** | Feasibility assessments, business process modeling, data flow diagrams, and information system design |
 | **Linux System Administration** | User and group management, file permissions, package management, and command-line administration |
 | **Network Configuration & Security** | Simulated network configuration, packet analysis, vulnerability scanning, and security controls |
 
