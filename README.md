@@ -48,7 +48,7 @@ Skills and tools practiced through academic coursework and simulated labs.
 | --- | --- |
 | **[Man-in-the-Middle Attack Research](https://github.com/DesiraeBolich/cybersecurity-research/tree/main/man-in-the-middle-attacks)** | Attack techniques, network vulnerabilities, threat indicators, and defensive mitigation strategies |
 | **[Systems Analysis & Design](https://github.com/DesiraeBolich/systems-analysis-and-design/tree/main/hudson-kayak-adventures)** | Feasibility assessments, business process modeling, data flow diagrams, and information system design |
-| **Linux System Administration** | User and group management, file permissions, package management, and command-line administration |
+| **[Linux System Administration](https://github.com/DesiraeBolich/linux-system-administration)** | User and group management, file permissions, package management, and command-line administration |
 | **Network Configuration & Security** | Simulated network configuration, packet analysis, vulnerability scanning, and security controls |
 
 *Additional project documentation is being developed for this portfolio. Links will be added as repositories are published.*
